@@ -14,7 +14,7 @@
 
 <br clear="both">
 <div align="center">
-<a href="https://app.daily.dev/Mohitb07"><img src="./devcard.svg" width="400" alt="Mohit Bisht's Dev Card"/></a>
+<!-- <a href="https://app.daily.dev/Mohitb07"><img src="./devcard.svg" width="400" alt="Mohit Bisht's Dev Card"/></a> -->
 </div>
 
 ###
