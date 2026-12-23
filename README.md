@@ -4,6 +4,8 @@
 
 I build web and mobile applications with JavaScript, TypeScript, React, Next.js, Node.js and React Native.
 
+My internship and freelance experience includes production frontend modules, REST and GraphQL APIs, authentication and payment integrations.
+
 I'm currently maintaining [wondrMart](https://github.com/Mohitb07/wondrmart-nextjs) and learning more about front-end development, data structures and algorithms.
 
 ## Selected projects
