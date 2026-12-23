@@ -1,49 +1,23 @@
-<h2 align="left">Hi 👋 My name is Mohit Singh Bisht and I'm a Full-Stack Developer from India.</h2>
+# Hi, I'm Mohit Singh Bisht 👋
 
-###
+**Full-stack developer from Delhi, India**
 
-<h2 align="left">About Me</h2>
+I build web and mobile applications with JavaScript, TypeScript, React, Next.js, Node.js and React Native.
 
-###
+I'm currently maintaining [wondrMart](https://github.com/Mohitb07/wondrmart-nextjs) and learning more about front-end development, data structures and algorithms.
 
-<br clear="both">
+## Selected projects
 
-<p align="left">- 🔭 I’m currently maintaining wondrMart<br><br>- 🌱 I’m currently learning Front End Development & Data Structures and Algorithms<br><br>- 👨‍💻 My portfolio site https://mohitbisht.vercel.app/<br><br>- 💬 Ask me about React, NodeJs, Javascript, React Native, Frontend, Web Development<br><br>- 📫 How to reach me bmohit980@gmail.com, LinkedIn - https://www.linkedin.com/in/mohitbisht19/</p>
+- [wondrMart](https://github.com/Mohitb07/wondrmart-nextjs) — An e-commerce storefront and admin dashboard built with Next.js and TypeScript.
+- [DirtyBits](https://github.com/Mohitb07/DirtyBits-Next-Js) — An online coding platform for skill-building and technical interview preparation.
+- [FaceSmash](https://github.com/Mohitb07/FaceSmash) — A React Native social app for Android and iOS.
 
-###
+## Toolbox
 
-<br clear="both">
-<div align="center">
-<!-- <a href="https://app.daily.dev/Mohitb07"><img src="./devcard.svg" width="400" alt="Mohit Bisht's Dev Card"/></a> -->
-</div>
+- **Languages:** JavaScript, TypeScript, HTML, CSS
+- **Web & mobile:** React, Next.js, React Native, Redux
+- **Backend & tools:** Node.js, Firebase, Git, npm
 
-###
+## Connect
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" width="42" alt="javascript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" height="30" width="42" alt="typescript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" width="42" alt="react logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="30" width="42" alt="redux logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" width="42" alt="html5 logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" width="42" alt="css3 logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" width="42" alt="nodejs logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="30" width="42" alt="tailwindcss logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" width="42" alt="git logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="30" width="42" alt="npm logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" width="42" alt="vscode logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/yarn/yarn-original.svg" height="30" width="42" alt="yarn logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="30" width="42" alt="firebase logo"  />
-</div>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=vue-dark&locale=en&hide_border=true&username=Mohitb07" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=vue-dark&hide_border=true&username=Mohitb07" height="150" alt="languages graph"  />
-  <br clear="both">
-  <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mohitb07&" alt="mohitb07" /></p>
-</div>
-
-###
-
-<br clear="both">
+[Portfolio](https://mohitbisht.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mohitbisht19/) · [Email](mailto:bmohit980@gmail.com)
