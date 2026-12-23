@@ -11,7 +11,6 @@ I'm currently maintaining [wondrMart](https://github.com/Mohitb07/wondrmart-next
 ## Selected projects
 
 - [wondrMart](https://github.com/Mohitb07/wondrmart-nextjs) — An e-commerce storefront and admin dashboard built with Next.js and TypeScript.
-- [DirtyBits](https://github.com/Mohitb07/DirtyBits-Next-Js) — An online coding platform for skill-building and technical interview preparation.
 - [FaceSmash](https://github.com/Mohitb07/FaceSmash) — A React Native social app for Android and iOS.
 
 ## Toolbox
@@ -42,7 +41,10 @@ I'm currently maintaining [wondrMart](https://github.com/Mohitb07/wondrmart-next
   <img src="https://github-readme-stats.vercel.app/api?hide_title=false&hide_rank=false&show_icons=true&count_private=true&disable_animations=false&theme=vue-dark&locale=en&hide_border=true&username=Mohitb07" height="150" alt="stats graph"  />
   <img src="https://github-readme-stats.vercel.app/api/top-langs?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=vue-dark&hide_border=true&username=Mohitb07" height="150" alt="languages graph"  />
   <br clear="both">
-  <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mohitb07&" alt="mohitb07" /></p>
+  <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mohitb07&theme=vue-dark&hide_border=true" alt="mohitb07" /></p>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mohitb07&theme=github_dark" width="100%" alt="GitHub contribution activity over the last year" />
+  <br />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Mohitb07&theme=github_dark&utcOffset=5.5" alt="Commits by hour in India time" />
 </div>
 
 ## Connect
